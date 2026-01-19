@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Darlene Beltran</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">
+      <a href="#">Darlene</a>
+    </div>
+
+    <!-- Hamburger -->
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Nav Links -->
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Case Studies</a>
+      <a href="#">Testimonials</a>
+      <a href="#">Recent Work</a>
+      <a href="#">Get In Touch</a>
+    </nav>
+
+    <!-- Socials -->
+    <div class="socials">
+      <img src="./image/LinkedIn.svg" alt="LinkedIn">
+      <img src="./image/github-svgrepo-com.svg" alt="GitHub">
+      <img src="./image/icons8-codewars-96.png" alt="Codewars">
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Darlene Beltran</h1>
+      <p>
+        Full-stack software engineer with a background in education and 13 years of teaching experience. 
+        I bring strong analytical thinking, collaboration skills, and the ability to translate complex requirements into scalable front- and back-end solutions.
+      </p>
+      <button class="cta">Let’s get started →</button>
+    </div>
+
+    <div class="hero-image">
+      <img src="./image/me.jpeg" alt="Profile">
+    </div>
+  </section>
+
+  <!-- WORKED WITH -->
+  <section class="worked-with">
+    <p>Worked with</p>
+    <div class="logos">
+      <img src="./image/OFFICIAL_SEAL_gray-_500x500_.png" alt="Official Seal">
+      <img src="./image/ClintIndependentSchoolDistrictPrimaryThumbnailImage.png" alt="CISD">
+      <img src="./image/SEISD-White.png" alt="SEISD">
+    </div>
+  </section>
+
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
